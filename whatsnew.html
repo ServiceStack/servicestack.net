@@ -144,6 +144,60 @@ mountAll()
 <div class="relative px-6 pt-16 pb-20 lg:px-8 lg:pt-24 lg:pb-28">
 
     <div class="relative mx-auto max-w-7xl">
+        <h2 class="text-center mb-4 text-6xl md:text-7xl font-bold tracking-tighter leading-tight">v10.6</h2>
+        <div class="text-center text-lg font-normal text-gray-500">December 9, 2026</div>
+            <div class="mt-2 flex justify-center">
+                <a href="podcasts/v10-6-release" class="group flex items-center gap-2 rounded-full bg-white/25 p-1.5 text-xs text-slate-900 ring-1 ring-inset ring-black/[0.08] hover:bg-white/50 hover:ring-black/[0.13]">
+                    <img src="/img/svgs/podcast.svg" alt="" class="h-8 w-8 rounded-full">
+                    <div class="pr-2">
+                        <p class="font-semibold">
+                            Listen to podcast episode
+                        </p>
+                        <p class="text-gray-600">ServiceStack v10.6 Release</p>
+                    </div>
+                </a>
+            </div>
+        <div class="mb-8"></div>
+            <div class="flex flex-wrap my-24">
+                <div class="w-full sm:w-1/2 animated px-4">
+                    <a href="https://docs.servicestack.net/releases/v10_06#upgrading"><img src="/img/posts/v10-6-security/bg.webp" alt="" loading="lazy"></a>
+                </div>
+                <div class="w-full sm:w-1/2 text-left wow fadeInLeft animated px-4">
+                    <h3 class="m-0 mb-4">
+                        <a class="text-2xl font-normal text-blue-500 hover:text-blue-600" href="https://docs.servicestack.net/releases/v10_06#upgrading">v10.6 - a security and quality release, recommended for all users</a>
+                    </h3>
+                    <div class="prose max-w-none">
+                        <p>ServiceStack v10.6 is our final release of 2026, and its focus is quality. It fixes three security advisories reported by the community: <strong>OAuth sign-ins</strong> now require a single-use <code>state</code>, never link identities by username, match by email only when the provider verified it, and can't move an identity between accounts. <strong>AI Chat</strong> cached files can no longer run scripts in your App's origin, or be used to read other users' files.</p>
+<p><code>ServiceStack.Text</code> also no longer accepts <code>ISerializable</code> types from <code>__type</code> metadata without an explicit opt-in, and packages now require the <strong>.NET 10.0.16</strong> fixes from Microsoft's December security release. The release notes include an <strong>upgrade checklist</strong> for the changes that need action, including RabbitMQ 4.3+ output queues and Background Jobs enum storage.</p>
+
+                    </div>
+                    <div class="text-center sm:text-left my-10">
+                        <a href="https://docs.servicestack.net/releases/v10_06#upgrading" class="text-white text-sm font-semibold py-2.5 px-3.5 rounded outline-none focus:outline-none mr-1 mb-1 bg-slate-700 active:bg-slate-600 shadow hover:shadow-lg ease-linear transition-all duration-150">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+            </div>        
+            <div class="flex flex-wrap my-24">
+                <div class="w-full sm:w-1/2 animated px-4">
+                    <a href="https://docs.servicestack.net/releases/v10_06#servicestack.ai.chat-cli-subscription-providers"><img src="/img/posts/ai-chat-cli-providers/bg.webp" alt="" loading="lazy"></a>
+                </div>
+                <div class="w-full sm:w-1/2 text-left wow fadeInLeft animated px-4">
+                    <h3 class="m-0 mb-4">
+                        <a class="text-2xl font-normal text-blue-500 hover:text-blue-600" href="https://docs.servicestack.net/releases/v10_06#servicestack.ai.chat-cli-subscription-providers">AI Chat - use your Claude Code, Codex and Antigravity subscriptions</a>
+                    </h3>
+                    <div class="prose max-w-none">
+                        <p><strong>AI Chat</strong> can now use the AI subscriptions you already pay for during local development. When the <strong>Claude Code</strong> (<code>claude</code>), <strong>Codex</strong> (<code>codex</code>) or <strong>Google Antigravity</strong> (<code>agy</code>) CLI is installed and signed in, requests run through it instead of a paid API key. On hosted servers without the CLI, the same providers fall back to their regular HTTP APIs using the same <code>llms.json</code>, so you don't need different configs for development and production.</p>
+<p>Antigravity discovers the models available to your subscription, Claude Code sends images and documents natively, and Codex supports reasoning effort, <code>json_schema</code> structured output and reports token usage. You can also now switch between <strong>ChatGPT subscriptions</strong> and workspaces, and the new <strong>Sarvam AI</strong> provider adds Sarvam-105B, GLM-5.3, DeepSeek V4.1 Flash and Gemma 4 models with tool calling and reasoning.</p>
+
+                    </div>
+                    <div class="text-center sm:text-left my-10">
+                        <a href="https://docs.servicestack.net/releases/v10_06#servicestack.ai.chat-cli-subscription-providers" class="text-white text-sm font-semibold py-2.5 px-3.5 rounded outline-none focus:outline-none mr-1 mb-1 bg-slate-700 active:bg-slate-600 shadow hover:shadow-lg ease-linear transition-all duration-150">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+            </div>        
         <h2 class="text-center mb-4 text-6xl md:text-7xl font-bold tracking-tighter leading-tight">v10.5</h2>
         <div class="text-center text-lg font-normal text-gray-500">November 11, 2026</div>
             <div class="mt-2 flex justify-center">
